@@ -1,0 +1,21 @@
+__pycache__/
+alignment.txt
+blip2_pretrained_flant5xxl.pth
+download_model.sh
+vicuna-7b*
+answer
+prerained_minigpt4_7b.pth
+run_minigpt4.sh
+models/minigpt4.ipynb
+azure_config.sh
+.env
+
+# Results folders
+results/
+results_*/
+Qwen2.5-Omni-3B-Q4_K_M/
+Qwen2.5-Omni-3B-Q8_0/
+
+# Model weights
+*.gguf
+model/
